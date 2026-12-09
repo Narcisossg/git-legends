@@ -19,7 +19,8 @@ window.GAME_DATA = {
     { title: "Spectre du Rollback",       power: "Revient à la version d'hier avant que le client ne remarque." },
     { title: "Forgeron des Certificats",  power: "Renouvelle les certificats avant leur expiration. Toujours." },
     { title: "Maître du Load Balancer",   power: "Répartit la charge si bien que personne ne la sent." },
-    { title: "Sorcier du Shell",          power: "Écrit un script bash de 200 lignes qui marche du premier coup." }
+    { title: "Sorcier du Shell",          power: "Écrit un script bash de 200 lignes qui marche du premier coup." },
+    { title: "Dieu-démon de Loki",        power: "Agrège le pouvoir de l'aura en un point."}
   ],
 
   // manies (dos de la carte)
@@ -35,7 +36,8 @@ window.GAME_DATA = {
     "Connaît son adresse IP publique par cœur.",
     "Met des alias partout, même pour ls.",
     "Vérifie trois fois avant un rm -rf.",
-    "Documente ses scripts. Vraiment."
+    "Documente ses scripts. Vraiment.",
+    "Respecte les conventions de sécurité, à la lettre."
   ],
 
   // objets fétiches
@@ -47,7 +49,8 @@ window.GAME_DATA = {
     "Raspberry Pi qui héberge tout son réseau",
     "Carnet rempli d'adresses IP",
     "Casque antibruit pour la salle serveur",
-    "Câble console bleu de Cisco"
+    "Câble console bleu de Cisco",
+    "Câble HDMI Samsung"
   ],
 
   // devises d'équipe
@@ -59,7 +62,8 @@ window.GAME_DATA = {
     "Une sauvegarde non testée n'est pas une sauvegarde.",
     "Automatiser une fois, dormir pour toujours.",
     "Zéro downtime, zéro stress.",
-    "Le pipeline est vert, tout va bien."
+    "Le pipeline est vert, tout va bien.",
+    "Le pod est regénéré."
   ],
 
   // nom d'équipe : animal + adjectif accordé
@@ -75,7 +79,8 @@ window.GAME_DATA = {
     { name: "Axolotls",        gender: "m" },
     { name: "Mouettes",        gender: "f" },
     { name: "Yétis",           gender: "m" },
-    { name: "Baleines",        gender: "f" }
+    { name: "Baleines",        gender: "f" },
+    {name: "Renard",           gender: "m"}
   ],
   teamAdjectives: [
     { m: "Conteneurisés", f: "Conteneurisées" },
@@ -87,7 +92,7 @@ window.GAME_DATA = {
     { m: "Immuables",     f: "Immuables" },
     { m: "Haute Dispo",   f: "Haute Dispo" },
     { m: "Sans Downtime", f: "Sans Downtime" },
-    { m: "en Production", f: "en Production" }
+    { m: "en Production", f: "en Production" },
   ],
 
   // statistiques
@@ -98,6 +103,7 @@ window.GAME_DATA = {
     { id: "commune",    label: "Commune",    weight: 50, bonus: 0 },
     { id: "rare",       label: "Rare",       weight: 30, bonus: 6 },
     { id: "epique",     label: "Épique",     weight: 15, bonus: 12 },
+    { id: "ultra-rare", label: "Ultra-Rare", weight: 28, bonus: 25},
     { id: "legendaire", label: "Légendaire", weight: 5,  bonus: 20 }
   ],
 
