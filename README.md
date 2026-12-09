@@ -132,5 +132,8 @@ Le site fonctionne sans serveur : vous pouvez l'ouvrir directement dans un navig
 - Empêcher toute modification directe de `main` : tout doit passer par une relecture.
 - Ajouter une cinquième statistique aux cartes.
 
-
-# Voici nos prenoms : Narciso, Ethan, Arnaud, Alexis
+## Pipeline:
+## La premier partie de la pipeline permet de vérifier si les variables git on bien été intégrés ## selon des nos regles
+##  la deuxieme partie permet de supprimer le code actuel en ligne et de coller le code qui a été push
+## la troisieme partie permet de deployer sur azure en utilisant les variables et secret github*
+## pour debugg il souffit d'aller sur le github puis action et régarder l'action qui bloque
